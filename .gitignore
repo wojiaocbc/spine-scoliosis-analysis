@@ -1,0 +1,49 @@
+# ── 敏感信息 ────────────────────
+.env
+*.env
+!.env.example
+
+# ── 数据库文件 ──────────────────
+*.db
+*.sqlite3
+
+# ── AI 模型文件（太大，不适合 git）─
+*.pt
+*.pth
+results/models/
+
+# ── Python ───────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── 虚拟环境 ────────────────────
+venv/
+.venv/
+env/
+env.bak/
+
+# ── IDE ──────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── 系统文件 ────────────────────
+.DS_Store
+Thumbs.db
+
+# ── 临时/运行时文件 ──────────────
+*.log
+tmp/
+temp/
+uploads/
+
+# ── 内部笔记（含服务器 IP）──────
+部署问题排查记录.txt
